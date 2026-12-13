@@ -64,8 +64,8 @@ cd gibberlink-talk
 
 # Utilisation Online
 
-Codeur :
+# Humain vers IA :
 https://indomptablebar.github.io/gibberlink-talk/
 
-Decodeur :
+# IA vers humain :
 https://indomptablebar.github.io/gibberlink-talk/decode.html
