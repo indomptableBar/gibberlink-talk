@@ -62,3 +62,10 @@ Vous voila maintenant capable de parler en language IA ou langue des robots. (C'
 [https://github.com/indomptableBar/gibberlink-talk.git]
 cd gibberlink-talk
 
+# Utilisation Online
+
+Codeur :
+https://indomptablebar.github.io/gibberlink-talk/
+
+Decodeur :
+https://indomptablebar.github.io/gibberlink-talk/decode.html
